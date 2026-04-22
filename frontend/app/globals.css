@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.prose h2 {
+  @apply text-xl font-semibold text-gray-800 mt-6 mb-2 border-b border-gray-200 pb-1;
+}
+
+.prose h3 {
+  @apply text-lg font-medium text-gray-700 mt-4 mb-1;
+}
+
+.prose ul {
+  @apply list-disc ml-5 space-y-1 text-gray-700;
+}
+
+.prose ol {
+  @apply list-decimal ml-5 space-y-1 text-gray-700;
+}
+
+.prose strong {
+  @apply font-semibold text-gray-800;
+}
+
+.prose p {
+  @apply text-gray-700 leading-relaxed mb-3;
+}
+
+.prose hr {
+  @apply border-gray-200 my-4;
+}
+
+.streaming-cursor::after {
+  content: "▋";
+  animation: blink 1s step-end infinite;
+  color: #6366f1;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
